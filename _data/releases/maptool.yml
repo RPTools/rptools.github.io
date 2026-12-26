@@ -1,28 +1,28 @@
 {
-  "version": "1.18.9",
-  "release-page": "https://github.com/RPTools/maptool/releases/tag/1.18.9",
-  "release-date": "2026-11-21T19:12:39Z",
+  "version": "1.18.10",
+  "release-page": "https://github.com/RPTools/maptool/releases/tag/1.18.10",
+  "release-date": "2026-12-26T06:59:59Z",
   "assets": {
     "windows": {
-      "exe": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9.exe",
-      "msi": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9.msi",
-      "zip": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9-win.zip"
+      "exe": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10.exe",
+      "msi": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10.msi",
+      "zip": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10-win.zip"
     },
     "mac-intel": {
-      "dmg": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9-intel.dmg",
-      "pkg": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9-intel.pkg",
-      "zip": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9-mac-intel.app.zip"
+      "dmg": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10-intel.dmg",
+      "pkg": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10-intel.pkg",
+      "zip": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10-mac-intel.app.zip"
     },
     "mac-apple-silicon": {
-      "dmg": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9-apple-silicon.dmg",
-      "pkg": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9-apple-silicon.pkg",
-      "zip": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9-mac-apple-silicon.app.zip"
+      "dmg": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10-apple-silicon.dmg",
+      "pkg": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10-apple-silicon.pkg",
+      "zip": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10-mac-apple-silicon.app.zip"
     },
     "linux": {
-      "deb": "https://github.com/RPTools/maptool/releases/download/1.18.9/maptool_1.18.9-amd64.deb",
-      "rpm": "https://github.com/RPTools/maptool/releases/download/1.18.9/maptool-1.18.9-x86_64.rpm",
-      "arch": "https://github.com/RPTools/maptool/releases/download/1.18.9/maptool-1.18.9-x86_64.pkg.tar.zst",
-      "zip": "https://github.com/RPTools/maptool/releases/download/1.18.9/MapTool-1.18.9-linux.zip"
+      "deb": "https://github.com/RPTools/maptool/releases/download/1.18.10/maptool_1.18.10-amd64.deb",
+      "rpm": "https://github.com/RPTools/maptool/releases/download/1.18.10/maptool-1.18.10-x86_64.rpm",
+      "arch": "https://github.com/RPTools/maptool/releases/download/1.18.10/maptool-1.18.10-x86_64.pkg.tar.zst",
+      "zip": "https://github.com/RPTools/maptool/releases/download/1.18.10/MapTool-1.18.10-linux.zip"
     }
   }
 }
